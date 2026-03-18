@@ -1,0 +1,13 @@
+import AdminSidebar from "@/components/AdminSidebar";
+import React from "react";
+
+export default function AdminDashboardLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <div className="flex min-h-screen">
+      <AdminSidebar />
+      <main className="flex-1 p-6 bg-gray-100">
+        {children}
+      </main>
+    </div>
+  );
+}
